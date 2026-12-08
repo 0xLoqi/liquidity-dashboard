@@ -1,11 +1,10 @@
 {
   "current_regime": "balanced",
   "proposed_regime": "balanced",
-  "consecutive_days": 28,
+  "consecutive_days": 29,
   "last_score": -2.5,
   "regime_start_date": "2026-11-27T21:42:43.658355",
   "score_history": [
-    -5.0,
     -2.0,
     -2.0,
     -1.0,
@@ -19,6 +18,7 @@
     0.5,
     0.5,
     0.5,
+    -2.5,
     -2.5,
     -2.5,
     -2.5,
