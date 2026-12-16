@@ -1,9 +1,9 @@
 {
-  "current_regime": "defensive",
-  "proposed_regime": "defensive",
-  "consecutive_days": 10,
-  "last_score": -4.0,
-  "regime_start_date": "2026-12-11T06:14:31.483219",
+  "current_regime": "balanced",
+  "proposed_regime": "balanced",
+  "consecutive_days": 0,
+  "last_score": -1.0,
+  "regime_start_date": "2026-12-16T06:10:26.532775",
   "score_history": [
     -2.5,
     -2.5,
@@ -22,7 +22,6 @@
     -2.5,
     -2.5,
     -2.5,
-    -2.5,
     -4.0,
     -4.0,
     -4.0,
@@ -34,6 +33,7 @@
     -4.0,
     -4.0,
     -4.0,
-    -4.0
+    -4.0,
+    -1.0
   ]
 }
