@@ -1,7 +1,7 @@
 {
   "current_regime": "defensive",
   "proposed_regime": "defensive",
-  "consecutive_days": 6,
+  "consecutive_days": 7,
   "last_score": -4.0,
   "regime_start_date": "2026-12-16T21:26:37.154359",
   "score_history": [
@@ -12,7 +12,6 @@
     -2.5,
     -2.5,
     -2.5,
-    -2.5,
     -4.0,
     -4.0,
     -4.0,
@@ -27,6 +26,7 @@
     -4.0,
     -1.0,
     -1.0,
+    -4.0,
     -4.0,
     -4.0,
     -4.0,
